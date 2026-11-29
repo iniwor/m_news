@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "solicitud": "monitor-20261128-pm-180324-b",
+  "plantilla": "https://iniwor.github.io/m_news/",
+  "ref": "main",
+  "total": 1,
+  "solicitadas": 1,
+  "parcial": false,
+  "generado": "2026-11-29T00:07:46.397Z",
+  "portadas": [
+    {
+      "titulo": "Recuperan caja seca con mercancía en Temoaya",
+      "slug": "03-recuperan-caja-seca-mercancia-temoaya",
+      "archivo": "portadas/monitor-20261128-pm-180324-b/03-recuperan-caja-seca-mercancia-temoaya.webp",
+      "logotipo_verificado": true,
+      "archivo_png": "portadas/monitor-20261128-pm-180324-b/03-recuperan-caja-seca-mercancia-temoaya.png",
+      "imagen_utilizada": "https://edomex.quadratin.com.mx/www/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-28-at-12.00.01-PM-1.jpeg",
+      "alternativa_usada": false,
+      "intentos_imagen": 1,
+      "url_directa": "https://raw.githubusercontent.com/iniwor/m_news/main/portadas/monitor-20261128-pm-180324-b/03-recuperan-caja-seca-mercancia-temoaya.webp",
+      "url_webp": "https://raw.githubusercontent.com/iniwor/m_news/main/portadas/monitor-20261128-pm-180324-b/03-recuperan-caja-seca-mercancia-temoaya.webp",
+      "url_png": "https://raw.githubusercontent.com/iniwor/m_news/main/portadas/monitor-20261128-pm-180324-b/03-recuperan-caja-seca-mercancia-temoaya.png",
+      "url_pages": "https://iniwor.github.io/m_news/portadas/monitor-20261128-pm-180324-b/03-recuperan-caja-seca-mercancia-temoaya.webp",
+      "width": 1350,
+      "height": 1080,
+      "formato": "webp",
+      "calidad": 90,
+      "bytes": 95846,
+      "bytes_png": 1091806,
+      "ahorro_pct": 91,
+      "objetivo_700kb": true
+    }
+  ],
+  "errores": []
+}
