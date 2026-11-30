@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "solicitud": "monitor-20261130-am-055601",
+  "plantilla": "https://iniwor.github.io/m_news/",
+  "ref": "main",
+  "total": 1,
+  "solicitadas": 1,
+  "parcial": false,
+  "generado": "2026-11-30T12:01:09.080Z",
+  "portadas": [
+    {
+      "titulo": "Alertan por fraudes y falsas ofertas tras Buen Fin",
+      "slug": "03-fraudes-falsas-ofertas-buen-fin",
+      "archivo": "portadas/monitor-20261130-am-055601/03-fraudes-falsas-ofertas-buen-fin.webp",
+      "logotipo_verificado": true,
+      "archivo_png": "portadas/monitor-20261130-am-055601/03-fraudes-falsas-ofertas-buen-fin.png",
+      "imagen_utilizada": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/pv6kDOhhho2rkRpv10My5BYUg_k=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/XKM6SNIFJBDDVKWOQIZ5MWZ2L4.jpeg",
+      "alternativa_usada": false,
+      "intentos_imagen": 1,
+      "url_directa": "https://raw.githubusercontent.com/iniwor/m_news/main/portadas/monitor-20261130-am-055601/03-fraudes-falsas-ofertas-buen-fin.webp",
+      "url_webp": "https://raw.githubusercontent.com/iniwor/m_news/main/portadas/monitor-20261130-am-055601/03-fraudes-falsas-ofertas-buen-fin.webp",
+      "url_png": "https://raw.githubusercontent.com/iniwor/m_news/main/portadas/monitor-20261130-am-055601/03-fraudes-falsas-ofertas-buen-fin.png",
+      "url_pages": "https://iniwor.github.io/m_news/portadas/monitor-20261130-am-055601/03-fraudes-falsas-ofertas-buen-fin.webp",
+      "width": 1350,
+      "height": 1080,
+      "formato": "webp",
+      "calidad": 90,
+      "bytes": 81010,
+      "bytes_png": 793518,
+      "ahorro_pct": 90,
+      "objetivo_700kb": true
+    }
+  ],
+  "errores": []
+}
