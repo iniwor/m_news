@@ -10,6 +10,7 @@ const OUTPUT = path.join(ROOT, 'portadas');
 const GENERATOR = 'https://iniwor.github.io/m_news/';
 const REF = process.env.GITHUB_REF_NAME || 'main';
 const SAFE = /^[a-z0-9][a-z0-9_-]{0,79}$/;
+const WIDTH = 1080, HEIGHT = 1350;
 const TARGET_WEBP_BYTES = 700 * 1024;
 const WEBP_QUALITIES = [90, 87, 84, 82];
 
@@ -52,16 +53,20 @@ async function render(page, item, filepath) {
     // Oculta avisos flotantes de la interfaz: nunca deben formar parte de la portada.
     '#toast {display:none!important}',
     '#cards .card {overflow:visible!important}',
-    '#cards .stage {overflow:visible!important;width:1350px!important}',
-    '#cards .stage canvas {width:1350px!important;height:1080px!important;max-width:none!important}'
+    `#cards .stage {overflow:visible!important;width:${WIDTH}px!important}`,
+    `#cards .stage canvas {width:${WIDTH}px!important;height:${HEIGHT}px!important;max-width:none!important}`
   ].join('\n')});
   const canvas=page.locator('#cards .card canvas').first();
   await canvas.waitFor({state:'visible',timeout:10000});
+  const intrinsic = await canvas.evaluate(el => ({width:el.width,height:el.height}));
+  if (intrinsic.width !== WIDTH || intrinsic.height !== HEIGHT) {
+    throw new Error('Canvas original inválido, tamaño ' + intrinsic.width + 'x' + intrinsic.height);
+  }
   if (await page.locator('#toast').isVisible()) throw new Error('Aviso flotante visible: se cancela la captura.');
   await canvas.screenshot({path:filepath,animations:'disabled',timeout:45000});
   const png=await fs.readFile(filepath);
   const width=png.readUInt32BE(16),height=png.readUInt32BE(20);
-  if(png.subarray(0,8).toString('hex')!=='89504e470d0a1a0a'||width!==1350||height!==1080) {
+  if(png.subarray(0,8).toString('hex')!=='89504e470d0a1a0a'||width!==WIDTH||height!==HEIGHT) {
     throw new Error('PNG inválido, tamaño '+width+'x'+height);
   }
   return {width,height,bytes:png.length};
@@ -104,7 +109,7 @@ async function compressWebp(pngPath, webpPath) {
     if (buffer.length <= TARGET_WEBP_BYTES) break;
   }
   const meta = await sharp(chosen.buffer).metadata();
-  if (meta.format !== 'webp' || meta.width !== 1350 || meta.height !== 1080 ||
+  if (meta.format !== 'webp' || meta.width !== WIDTH || meta.height !== HEIGHT ||
       chosen.buffer.subarray(0,4).toString() !== 'RIFF' ||
       chosen.buffer.subarray(8,12).toString() !== 'WEBP') {
     throw new Error('WebP inválido o dimensiones inesperadas');
@@ -159,7 +164,7 @@ async function main() {
 
   const browser = await chromium.launch({headless:true,args:['--no-sandbox']});
   try {
-    const context = await browser.newContext({viewport:{width:1600,height:1300},deviceScaleFactor:1,locale:'es-MX'});
+    const context = await browser.newContext({viewport:{width:1600,height:1700},deviceScaleFactor:1,locale:'es-MX'});
     const page = await context.newPage();
     // Sirve la plantilla original y su logotipo desde el mismo commit.
     await page.route(GENERATOR, route => route.fulfill({path:path.join(ROOT, 'index.html')}));
@@ -193,7 +198,8 @@ async function main() {
         const expected = new Set(data.items.map(item => item.slug));
         if (existing.ok === true && existing.total === data.items.length &&
             Array.isArray(existing.portadas) &&
-            existing.portadas.every(item => expected.has(item.slug)) &&
+            existing.portadas.length === data.items.length &&
+            existing.portadas.every(item => expected.has(item.slug) && item.width === WIDTH && item.height === HEIGHT && item.formato === 'webp') &&
             (await Promise.all(existing.portadas.map(item =>
               fs.access(path.join(ROOT, item.archivo)).then(() => true).catch(() => false)
             ))).every(Boolean)) {
