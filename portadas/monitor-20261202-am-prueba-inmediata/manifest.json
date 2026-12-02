@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "solicitud": "monitor-20261202-am-prueba-inmediata",
+  "plantilla": "https://iniwor.github.io/m_news/",
+  "ref": "main",
+  "total": 1,
+  "solicitadas": 1,
+  "parcial": false,
+  "generado": "2026-12-02T19:05:55.928Z",
+  "portadas": [
+    {
+      "titulo": "Mujeres marchan en Toluca y piden intervención de la ONU",
+      "slug": "01-marcha-mujeres-toluca-onu",
+      "archivo": "portadas/monitor-20261202-am-prueba-inmediata/01-marcha-mujeres-toluca-onu.webp",
+      "logotipo_verificado": true,
+      "archivo_png": "portadas/monitor-20261202-am-prueba-inmediata/01-marcha-mujeres-toluca-onu.png",
+      "imagen_utilizada": "https://seunonoticias.mx/wp-content/uploads/2026/12/toluca-marcha-mujeres-afganistan-onu_20261201_210652_0000.jpg",
+      "alternativa_usada": false,
+      "intentos_imagen": 1,
+      "url_directa": "https://raw.githubusercontent.com/iniwor/m_news/main/portadas/monitor-20261202-am-prueba-inmediata/01-marcha-mujeres-toluca-onu.webp",
+      "url_webp": "https://raw.githubusercontent.com/iniwor/m_news/main/portadas/monitor-20261202-am-prueba-inmediata/01-marcha-mujeres-toluca-onu.webp",
+      "url_png": "https://raw.githubusercontent.com/iniwor/m_news/main/portadas/monitor-20261202-am-prueba-inmediata/01-marcha-mujeres-toluca-onu.png",
+      "url_pages": "https://iniwor.github.io/m_news/portadas/monitor-20261202-am-prueba-inmediata/01-marcha-mujeres-toluca-onu.webp",
+      "width": 1080,
+      "height": 1350,
+      "formato": "webp",
+      "calidad": 90,
+      "bytes": 162184,
+      "bytes_png": 1509404,
+      "ahorro_pct": 89,
+      "objetivo_700kb": true
+    }
+  ],
+  "errores": []
+}
