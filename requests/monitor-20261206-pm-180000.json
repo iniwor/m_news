@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "titulo": "Ecatepec retira 22 cámaras parásitas en Los Héroes",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/retiran-camaras-parasitas-los-heroes-ecatepec_20261206_143117_0000.jpg",
+      "slug": "01-ecatepec-retira-22-camaras-parasitas"
+    },
+    {
+      "titulo": "Amecameca retirará siete palmeras por riesgo de colapso",
+      "imagen": "https://wp.lajornada.prod.andes.news/wp-content/uploads/2026/12/palmeras-monumentales-de-amecameca-seran-retiradas.jpg",
+      "slug": "02-amecameca-retirara-siete-palmeras-riesgo-colapso"
+    },
+    {
+      "titulo": "Marcha opositora reúne a 150 personas en Toluca",
+      "imagen": "https://i0.wp.com/adnoticias.mx/wp-content/uploads/2026/12/marcha.jpg-1.jpeg?fit=1200%2C675&ssl=1",
+      "slug": "03-marcha-opositora-reune-150-personas-toluca"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-06",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "01-ecatepec-retira-22-camaras-parasitas",
+        "copy": "Ecatepec retira 22 cámaras parásitas en Los Héroes\n\n#Ecatepec #Seguridad #Videovigilancia\n\nLa Policía de Ecatepec retiró 22 cámaras instaladas de manera ilegal en el fraccionamiento Los Héroes Ecatepec durante un operativo realizado el 6 de diciembre. En la acción participaron la Fuerza de Tarea Marina y autoridades estatales. Con esta intervención, el municipio reportó 559 dispositivos neutralizados.",
+        "fuente": "https://seunonoticias.mx/2026/12/06/retiran-22-camaras-parasitas-en-los-heroes-ecatepec-suman-559-en-el-municipio/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-amecameca-retirara-siete-palmeras-riesgo-colapso",
+        "copy": "Amecameca retirará siete palmeras por riesgo de colapso\n\n#Amecameca #ProteccionCivil #Seguridad\n\nSiete palmeras de entre 60 y 70 años serán retiradas de la Plaza Pública Municipal de Amecameca, luego de que estudios realizados por especialistas detectaron descomposición en sus bases. Protección Civil municipal señaló que los ejemplares, de hasta 12 metros y varias toneladas de peso, representan un riesgo para la población. El ayuntamiento pidió respetar la señalización y los acordonamientos durante los trabajos.",
+        "fuente": "https://lajornadaestadodemexico.com/palmeras-monumentales-de-amecameca-seran-retiradas/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "03-marcha-opositora-reune-150-personas-toluca",
+        "copy": "Marcha opositora reúne a 150 personas en Toluca\n\n#Toluca #Marcha #INE\n\nUna movilización convocada por México Unido Edomex y respaldada por una red nacional de organizaciones recorrió el centro de Toluca el 6 de diciembre. La protesta defendió la autonomía del Instituto Nacional Electoral y reunió a alrededor de 150 personas, de acuerdo con el reporte difundido.",
+        "fuente": "https://adnoticias.mx/marcha-opositora-en-toluca-ine/",
+        "tipo": "municipal"
+      }
+    ]
+  }
+}
