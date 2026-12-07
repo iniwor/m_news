@@ -1,0 +1,23 @@
+{
+  "items": [
+    {
+      "titulo": "Amecameca retirará siete palmeras por riesgo de colapso",
+      "imagen": "https://lajornadaestadodemexico.com/resizer/1Kn7rCGtJskLBeuHcnG3qadSYYA=/1200x675/filters:format(webp)/https://wp.lajornada.prod.andes.news/wp-content/uploads/2026/12/palmeras-monumentales-de-amecameca-seran-retiradas.jpg",
+      "slug": "02-amecameca-retirara-siete-palmeras-riesgo-colapso"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-06",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "02-amecameca-retirara-siete-palmeras-riesgo-colapso",
+        "copy": "Amecameca retirará siete palmeras por riesgo de colapso\n\n#Amecameca #ProteccionCivil #Seguridad\n\nSiete palmeras de entre 60 y 70 años serán retiradas de la Plaza Pública Municipal de Amecameca, luego de que estudios realizados por especialistas detectaron descomposición en sus bases. Protección Civil municipal señaló que los ejemplares, de hasta 12 metros y varias toneladas de peso, representan un riesgo para la población. El ayuntamiento pidió respetar la señalización y los acordonamientos durante los trabajos.",
+        "fuente": "https://lajornadaestadodemexico.com/palmeras-monumentales-de-amecameca-seran-retiradas/",
+        "tipo": "municipal"
+      }
+    ]
+  }
+}
