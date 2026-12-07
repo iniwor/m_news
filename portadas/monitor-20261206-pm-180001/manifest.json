@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "solicitud": "monitor-20261206-pm-180001",
+  "request_sha256": "3dc2b526c8088bd3b9cf64686cee85ae408482f736021429441146398038ea7c",
+  "plantilla": "https://iniwor.github.io/m_news/",
+  "ref": "main",
+  "total": 1,
+  "solicitadas": 1,
+  "parcial": false,
+  "generado": "2026-12-07T00:02:17.338Z",
+  "portadas": [
+    {
+      "titulo": "Amecameca retirará siete palmeras por riesgo de colapso",
+      "slug": "02-amecameca-retirara-siete-palmeras-riesgo-colapso",
+      "archivo": "portadas/monitor-20261206-pm-180001/02-amecameca-retirara-siete-palmeras-riesgo-colapso.webp",
+      "logotipo_verificado": true,
+      "archivo_png": "portadas/monitor-20261206-pm-180001/02-amecameca-retirara-siete-palmeras-riesgo-colapso.png",
+      "imagen_utilizada": "https://lajornadaestadodemexico.com/resizer/1Kn7rCGtJskLBeuHcnG3qadSYYA=/1200x675/filters:format(webp)/https://wp.lajornada.prod.andes.news/wp-content/uploads/2026/12/palmeras-monumentales-de-amecameca-seran-retiradas.jpg",
+      "alternativa_usada": false,
+      "intentos_imagen": 1,
+      "url_directa": "https://raw.githubusercontent.com/iniwor/m_news/main/portadas/monitor-20261206-pm-180001/02-amecameca-retirara-siete-palmeras-riesgo-colapso.webp",
+      "url_webp": "https://raw.githubusercontent.com/iniwor/m_news/main/portadas/monitor-20261206-pm-180001/02-amecameca-retirara-siete-palmeras-riesgo-colapso.webp",
+      "url_png": "https://raw.githubusercontent.com/iniwor/m_news/main/portadas/monitor-20261206-pm-180001/02-amecameca-retirara-siete-palmeras-riesgo-colapso.png",
+      "url_pages": "https://iniwor.github.io/m_news/portadas/monitor-20261206-pm-180001/02-amecameca-retirara-siete-palmeras-riesgo-colapso.webp",
+      "width": 1080,
+      "height": 1350,
+      "formato": "webp",
+      "calidad": 90,
+      "bytes": 80592,
+      "bytes_png": 1003514,
+      "ahorro_pct": 92,
+      "objetivo_700kb": true
+    }
+  ],
+  "errores": []
+}
