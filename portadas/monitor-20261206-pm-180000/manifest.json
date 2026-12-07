@@ -1,0 +1,64 @@
+{
+  "ok": true,
+  "solicitud": "monitor-20261206-pm-180000",
+  "request_sha256": "43af2d8637e07fed3f15a3e8414387e84da6d16afe13ebbc2fbc69247c236511",
+  "plantilla": "https://iniwor.github.io/m_news/",
+  "ref": "main",
+  "total": 2,
+  "solicitadas": 3,
+  "parcial": true,
+  "generado": "2026-12-07T00:01:10.389Z",
+  "portadas": [
+    {
+      "titulo": "Ecatepec retira 22 cámaras parásitas en Los Héroes",
+      "slug": "01-ecatepec-retira-22-camaras-parasitas",
+      "archivo": "portadas/monitor-20261206-pm-180000/01-ecatepec-retira-22-camaras-parasitas.webp",
+      "logotipo_verificado": true,
+      "archivo_png": "portadas/monitor-20261206-pm-180000/01-ecatepec-retira-22-camaras-parasitas.png",
+      "imagen_utilizada": "https://seunonoticias.mx/wp-content/uploads/2026/12/retiran-camaras-parasitas-los-heroes-ecatepec_20261206_143117_0000.jpg",
+      "alternativa_usada": false,
+      "intentos_imagen": 1,
+      "url_directa": "https://raw.githubusercontent.com/iniwor/m_news/main/portadas/monitor-20261206-pm-180000/01-ecatepec-retira-22-camaras-parasitas.webp",
+      "url_webp": "https://raw.githubusercontent.com/iniwor/m_news/main/portadas/monitor-20261206-pm-180000/01-ecatepec-retira-22-camaras-parasitas.webp",
+      "url_png": "https://raw.githubusercontent.com/iniwor/m_news/main/portadas/monitor-20261206-pm-180000/01-ecatepec-retira-22-camaras-parasitas.png",
+      "url_pages": "https://iniwor.github.io/m_news/portadas/monitor-20261206-pm-180000/01-ecatepec-retira-22-camaras-parasitas.webp",
+      "width": 1080,
+      "height": 1350,
+      "formato": "webp",
+      "calidad": 90,
+      "bytes": 92956,
+      "bytes_png": 1026216,
+      "ahorro_pct": 91,
+      "objetivo_700kb": true
+    },
+    {
+      "titulo": "Marcha opositora reúne a 150 personas en Toluca",
+      "slug": "03-marcha-opositora-reune-150-personas-toluca",
+      "archivo": "portadas/monitor-20261206-pm-180000/03-marcha-opositora-reune-150-personas-toluca.webp",
+      "logotipo_verificado": true,
+      "archivo_png": "portadas/monitor-20261206-pm-180000/03-marcha-opositora-reune-150-personas-toluca.png",
+      "imagen_utilizada": "https://i0.wp.com/adnoticias.mx/wp-content/uploads/2026/12/marcha.jpg-1.jpeg?fit=1200%2C675&ssl=1",
+      "alternativa_usada": false,
+      "intentos_imagen": 1,
+      "url_directa": "https://raw.githubusercontent.com/iniwor/m_news/main/portadas/monitor-20261206-pm-180000/03-marcha-opositora-reune-150-personas-toluca.webp",
+      "url_webp": "https://raw.githubusercontent.com/iniwor/m_news/main/portadas/monitor-20261206-pm-180000/03-marcha-opositora-reune-150-personas-toluca.webp",
+      "url_png": "https://raw.githubusercontent.com/iniwor/m_news/main/portadas/monitor-20261206-pm-180000/03-marcha-opositora-reune-150-personas-toluca.png",
+      "url_pages": "https://iniwor.github.io/m_news/portadas/monitor-20261206-pm-180000/03-marcha-opositora-reune-150-personas-toluca.webp",
+      "width": 1080,
+      "height": 1350,
+      "formato": "webp",
+      "calidad": 90,
+      "bytes": 177484,
+      "bytes_png": 1628394,
+      "ahorro_pct": 89,
+      "objetivo_700kb": true
+    }
+  ],
+  "errores": [
+    {
+      "slug": "02-amecameca-retirara-siete-palmeras-riesgo-colapso",
+      "titulo": "Amecameca retirará siete palmeras por riesgo de colapso",
+      "error": "No se pudo generar portada 02-amecameca-retirara-siete-palmeras-riesgo-colapso: agotadas 1 URL(s) verificadas. [{\"candidata\":1,\"intento\":1,\"error\":\"Fotografía no cargada: [{\\\"ok\\\":false,\\\"error\\\":\\\"No se pudo cargar la imagen.\\\"}]\"},{\"candidata\":1,\"intento\":2,\"error\":\"Fotografía no cargada: [{\\\"ok\\\":false,\\\"error\\\":\\\"No se pudo cargar la imagen.\\\"}]\"}]"
+    }
+  ]
+}
