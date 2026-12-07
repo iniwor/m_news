@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "titulo": "Tráiler choca contra muro y colapsa la México-Pachuca",
+      "imagen": "https://static.nmas.com.mx/Nmas/cms/accidente-de-trailer-colapsa-la-autopista-mexico-pachuca-en-ecatepec-edomex-1376x774.jpg",
+      "slug": "01-trailer-choca-muro-mexico-pachuca-ecatepec"
+    },
+    {
+      "titulo": "Sismo magnitud 5 sacude Chiapas; no sonó alerta sísmica",
+      "imagen": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/BiDOMsAvZuQoNfRcOCP0g7pUTzw=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/XWE4N3L6HRBJLCJLTF6XBZI46Y.png",
+      "slug": "02-sismo-magnitud-5-sacude-chiapas"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-07",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "01-trailer-choca-muro-mexico-pachuca-ecatepec",
+        "copy": "Tráiler choca contra muro y colapsa la México-Pachuca\n\n#Ecatepec #AccidenteVial #MexicoPachuca\n\nUn tráiler chocó contra el muro de contención de la autopista México-Pachuca, a la altura de Ecatepec, la noche del 6 de diciembre. El conductor intentó esquivar un automóvil compacto; el impacto afectó los carriles hacia la Ciudad de México y dejó vehículos varados, de acuerdo con el reporte difundido a las 21:18 horas.",
+        "fuente": "https://www.nmas.com.mx/estado-de-mexico/seguridad/accidentes/accidente-de-trailer-colapsa-la-autopista-mexico-pachuca-en-ecatepec-edomex-video/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-sismo-magnitud-5-sacude-chiapas",
+        "copy": "Sismo magnitud 5 sacude Chiapas; no sonó alerta sísmica\n\n#Chiapas #Sismo #ProteccionCivil\n\nUn sismo de magnitud 5 fue registrado la noche del domingo 6 de diciembre en Chiapas, con epicentro en Motozintla. El movimiento ocurrió dentro de la ventana del corte y, según el reporte consultado, no activó la alerta sísmica. No se incorporan daños que no hayan sido confirmados.",
+        "fuente": "https://www.elfinanciero.com.mx/nacional/2026/12/06/sismo-magnitud-5-sacude-chiapas-hoy-domingo-6-de-diciembre-no-sono-la-alerta-sismica/",
+        "tipo": "nacional"
+      }
+    ]
+  }
+}
