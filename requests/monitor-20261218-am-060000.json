@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "titulo": "Toluca incorpora segundo tren para rehabilitar calles",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/Toluca-incorpora-segundo-tren-de-pavimentacion-para-acelerar-rehabilitacion_20261217_220500_0000.jpg",
+      "slug": "01-toluca-segundo-tren-pavimentacion"
+    },
+    {
+      "titulo": "Ecatepec refuerza operativo de seguridad durante fiestas decembrinas",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/Azucena-Cisneros-refuerza-Operativo-Horda-contra-delitos-de-alto-impacto-en_20261217_214626_0000.jpg",
+      "slug": "02-ecatepec-operativo-horda-seguridad"
+    },
+    {
+      "titulo": "Samsung dejará de fabricar hornos en Tijuana tras fallo de la Corte",
+      "imagen": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/ITXFJ5CuBdsI09ZnuOoUhUNYNaA=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/RX2SKTREORCWFPHKXSQLVNNCME.jpg",
+      "slug": "03-samsung-hornos-tijuana-fallo-corte"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-18",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "01-toluca-segundo-tren-pavimentacion",
+        "copy": "Toluca incorpora segundo tren para rehabilitar calles\n\n#Toluca #Pavimentacion #ObrasPublicas\n\nEl Ayuntamiento de Toluca incorporó un segundo tren de pavimentación y comenzó trabajos en la calle Rafael M. Hidalgo este 17 de diciembre. La maquinaria permitirá atender vialidades al norte y sur del municipio de manera simultánea.\n\nEl proyecto contempla 1.5 kilómetros y 21 mil 658 metros cuadrados entre Paseo Tollocan y Jesús Carranza, con beneficio directo para 26 mil 31 habitantes de cuatro colonias. La inversión reportada para la nueva maquinaria es de 25 millones de pesos.",
+        "fuente": "https://seunonoticias.mx/2026/12/17/toluca-incorpora-segundo-tren-de-pavimentacion-para-acelerar-rehabilitacion-de-calles/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-ecatepec-operativo-horda-seguridad",
+        "copy": "Ecatepec refuerza operativo de seguridad durante fiestas decembrinas\n\n#Ecatepec #Seguridad #OperativoHorda\n\nEl gobierno de Ecatepec reforzó el Operativo Horda durante la temporada decembrina, con patrullajes y recorridos a pie en colonias con alta incidencia delictiva. Participan la Guardia Nacional, la Secretaría de Marina, la Policía Estatal y la Policía Municipal.\n\nLas corporaciones inspeccionaron alrededor de 30 vehículos y motocicletas. Además, el municipio suspendió una tienda de abarrotes en Valle de Ecatepec por venta irregular de alcohol; la estrategia continuará durante las festividades.",
+        "fuente": "https://seunonoticias.mx/2026/12/17/azucena-cisneros-refuerza-operativo-horda-contra-delitos-de-alto-impacto-en-ecatepec/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "03-samsung-hornos-tijuana-fallo-corte",
+        "copy": "Samsung dejará de fabricar hornos en Tijuana tras fallo de la Corte\n\n#Samsung #IVA #Tijuana\n\nSamsung Electronics dejará de fabricar hornos en su planta de Tijuana a finales de diciembre, luego de que la Suprema Corte respaldó el criterio del SAT sobre la retención del IVA. La línea produjo alrededor de 350 mil unidades en 2025 y sus trabajadores serán reasignados a la fabricación de televisores.\n\nLa empresa también reconsidera nuevas inversiones por el posible aumento de costos fiscales. La resolución fue emitida por unanimidad el 7 de diciembre en una controversia relacionada con operaciones IMMEX.",
+        "fuente": "https://www.elfinanciero.com.mx/empresas/2026/12/17/samsung-reduce-produccion-en-mexico-que-paso/",
+        "tipo": "nacional"
+      }
+    ]
+  }
+}
