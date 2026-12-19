@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "titulo": "Ecatepec destinará 900 millones de pesos a obra pública en 2027",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/Ecatepec-destinara-mas-de-900-millones-de-pesos-a-obra-publica-en-2027_20261218_211502_0000.jpg",
+      "slug": "01-ecatepec-obra-publica-2027"
+    },
+    {
+      "titulo": "Edomex mantendrá trámites de licencias durante vacaciones",
+      "imagen": "https://mexiquense.app/uploads/15_597ca0ba360c0721/WhatsApp_Image_2026-12-18_at_12.32.20.jpeg",
+      "slug": "02-edomex-licencias-vacaciones"
+    },
+    {
+      "titulo": "Diputados aplazan hasta enero reglas para elegir presidente de la Corte",
+      "imagen": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/wW3mgTDnj2O1wa9TD4x3syNirlg=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/45XF6YAJ7NFOFBEOO66GFDAI6I.jpeg",
+      "slug": "03-corte-reglas-sucesion-enero"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-19",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "01-ecatepec-obra-publica-2027",
+        "copy": "Ecatepec destinará 900 millones de pesos a obra pública en 2027\n\n#Ecatepec #ObraPublica #Presupuesto\n\nEl Cabildo de Ecatepec aprobó por unanimidad el Proyecto de Presupuesto de Ingresos y Egresos 2027 por 7 mil 137 millones 348 mil 307 pesos. De ese monto, 900 millones 861 mil 442 pesos se destinarán al Programa Anual de Obra Pública.\n\nLa inversión representa un aumento de 65.4 por ciento frente a 2024 y una reducción de 27.7 por ciento respecto al presupuesto de 2026, de acuerdo con las cifras presentadas por el Ayuntamiento.",
+        "fuente": "https://seunonoticias.mx/2026/12/18/ecatepec-destinara-mas-de-900-millones-de-pesos-a-obra-publica-en-2027/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-edomex-licencias-vacaciones",
+        "copy": "Edomex mantendrá trámites de licencias durante vacaciones\n\n#Edomex #Licencias #Movilidad\n\nEl Gobierno del Estado de México mantendrá durante el periodo vacacional la atención para tramitar licencias de conducir en 31 módulos fijos y cinco cajeros de renovación. El servicio se ofrecerá del 21 de diciembre al 5 de enero.\n\nLos módulos fijos atenderán de lunes a viernes, de 09:00 a 18:00 horas, mientras que los fines de semana habrá renovación en los cajeros, de acuerdo con la información de la Secretaría de Movilidad.",
+        "fuente": "https://mexiquensedigital.com/noticias/edomex-tramitara-licencias-en-vacaciones-en-31-modulos-y-cajeros/15_20261218194207_51409",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "03-corte-reglas-sucesion-enero",
+        "copy": "Diputados aplazan hasta enero reglas para elegir presidente de la Corte\n\n#SCJN #CamaraDeDiputados #Justicia\n\nLa Cámara de Diputados dejó para enero de 2027 la revisión de las reglas para elegir a quien encabezará la Suprema Corte de Justicia de la Nación. Ricardo Monreal informó que la contradicción constitucional sobre la sucesión no forma parte, por ahora, de la agenda de San Lázaro.\n\nEl debate mantiene abierta la discusión sobre la continuidad de Hugo Aguilar al frente del máximo tribunal y sobre el procedimiento que deberá definir el Congreso.",
+        "fuente": "https://www.elfinanciero.com.mx/nacional/2026/12/18/hugo-aguilar-seguira-al-frente-de-la-corte-monreal-deja-para-enero-la-revision-de-las-reglas-de-sucesion/",
+        "tipo": "nacional"
+      }
+    ]
+  }
+}
