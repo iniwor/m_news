@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "titulo": "Toluca refuerza vigilancia bancaria tras asaltos a cuentahabientes",
+      "imagen": "https://i0.wp.com/adnoticias.mx/wp-content/uploads/2026/12/bancos-seguridad-.png?fit=1200%2C675&ssl=1",
+      "slug": "01-toluca-vigilancia-bancaria"
+    },
+    {
+      "titulo": "Docentes de UAEMex protestan por retención de ISR en aguinaldos",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/Protestan-docentes-de-la-UAEMex-contra-retencion-de-ISR-en-aguinaldos_20261218_130328_0000.jpg",
+      "slug": "02-uaemex-protesta-isr-aguinaldos"
+    },
+    {
+      "titulo": "Detienen a alcaldesa de Donato Guerra por presunto peculado",
+      "imagen": "https://i0.wp.com/mvrnoticias.com.mx/wp-content/uploads/2026/12/img_6880.jpg?fit=420%2C245&ssl=1",
+      "slug": "03-donato-guerra-alcaldesa-peculado"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-18",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "01-toluca-vigilancia-bancaria",
+        "copy": "Toluca refuerza vigilancia bancaria tras asaltos a cuentahabientes\n\n#Toluca #Seguridad #Bancos\n\nToluca reforzó la vigilancia en sucursales bancarias y corredores comerciales tras dos asaltos ocurridos esta semana. El Operativo Barón Rojo intensificó patrullajes, monitoreo del C4 y coordinación con instituciones financieras.\n\nEl Ayuntamiento también ofrece acompañamiento policial gratuito para retiros y traslados de efectivo, solicitado mediante el 911. Los dos casos dejaron personas heridas y pérdidas por un millón 575 mil pesos.",
+        "fuente": "https://adnoticias.mx/toluca-refuerza-vigilancia-bancaria-asaltos-cuentahabientes/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-uaemex-protesta-isr-aguinaldos",
+        "copy": "Docentes de UAEMex protestan por retención de ISR en aguinaldos\n\n#UAEMex #Aguinaldo #ISR\n\nDocentes de la UAEMex protestaron frente a Rectoría, en el centro de Toluca, contra la retención del ISR en sus aguinaldos. Exigieron que la universidad absorba el costo de la contribución y respete la cláusula 43 de su contrato colectivo.\n\nEl personal rechazó una compensación anunciada para el primer trimestre de 2027 porque el descuento varía según salario, categoría y contratación. Los profesores analizan acciones legales y no confirmaron un paro.",
+        "fuente": "https://seunonoticias.mx/2026/12/18/protestan-docentes-de-la-uaemex-contra-retencion-de-isr-en-aguinaldos/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "03-donato-guerra-alcaldesa-peculado",
+        "copy": "Detienen a alcaldesa de Donato Guerra por presunto peculado\n\n#DonatoGuerra #Fiscalia #Peculado\n\nLa Fiscalía General de la República detuvo este viernes a la presidenta municipal de Donato Guerra, María del Carmen Albarrán Gabriel, por su presunta responsabilidad en peculado. La captura ocurrió mientras ejercía el cargo para el periodo 2025-2027.\n\nLa información difundida vincula el caso con observaciones a la administración municipal sobre registros y recursos de fondos federales. La responsabilidad penal deberá determinarse ante la autoridad judicial.",
+        "fuente": "https://mvrnoticias.com.mx/2026/12/18/detienen-a-alcaldesa-de-donato-guerra-cercana-a-higinio-martinez-por-presunto-peculado/?utm_source=rss&utm_medium=rss&utm_campaign=detienen-a-alcaldesa-de-donato-guerra-cercana-a-higinio-martinez-por-presunto-peculado",
+        "tipo": "municipal"
+      }
+    ]
+  }
+}
