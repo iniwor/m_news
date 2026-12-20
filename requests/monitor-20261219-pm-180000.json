@@ -1,0 +1,23 @@
+{
+  "items": [
+    {
+      "titulo": "Retiran 71 cámaras irregulares en Ecatepec",
+      "imagen": "https://mexiquense.app/uploads/15_20261218154821_7729/WhatsApp_Image_2026-12-18_at_09.07.00.jpeg",
+      "slug": "01-ecatepec-camaras-irregulares"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-19",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "01-ecatepec-camaras-irregulares",
+        "copy": "Retiran 71 cámaras irregulares en Ecatepec\n\n#Ecatepec #Seguridad #Videovigilancia\n\nFuerzas federales, estatales y municipales localizaron y retiraron 71 dispositivos de videovigilancia instalados de forma irregular en la colonia La Veleta, Ecatepec. El operativo fue encabezado por la Secretaría de Marina, con participación de la SSEM, la FGR, la Policía Municipal y el Ayuntamiento.\n\nLos equipos quedaron asegurados y a disposición de la autoridad competente para las investigaciones correspondientes. La acción forma parte de las labores de prevención del delito y coordinación institucional.",
+        "fuente": "https://mexiquensedigital.com/noticias/marina-encabeza-retiro-de-71-camaras-irregulares-en-ecatepec/15_20261218154821_7729",
+        "tipo": "municipal"
+      }
+    ]
+  }
+}
