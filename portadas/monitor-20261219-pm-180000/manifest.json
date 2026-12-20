@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "solicitud": "monitor-20261219-pm-180000",
+  "request_sha256": "8dae54f63cdde2a70b4187a4c56e54c4929600d99706817d25c7e6e147c672b7",
+  "plantilla": "https://iniwor.github.io/m_news/",
+  "ref": "main",
+  "total": 1,
+  "solicitadas": 1,
+  "parcial": false,
+  "generado": "2026-12-20T00:03:26.024Z",
+  "portadas": [
+    {
+      "titulo": "Retiran 71 cámaras irregulares en Ecatepec",
+      "slug": "01-ecatepec-camaras-irregulares",
+      "archivo": "portadas/monitor-20261219-pm-180000/01-ecatepec-camaras-irregulares.webp",
+      "logotipo_verificado": true,
+      "archivo_png": "portadas/monitor-20261219-pm-180000/01-ecatepec-camaras-irregulares.png",
+      "imagen_utilizada": "https://mexiquense.app/uploads/15_20261218154821_7729/WhatsApp_Image_2026-12-18_at_09.07.00.jpeg",
+      "alternativa_usada": false,
+      "intentos_imagen": 1,
+      "url_directa": "https://raw.githubusercontent.com/iniwor/m_news/main/portadas/monitor-20261219-pm-180000/01-ecatepec-camaras-irregulares.webp",
+      "url_webp": "https://raw.githubusercontent.com/iniwor/m_news/main/portadas/monitor-20261219-pm-180000/01-ecatepec-camaras-irregulares.webp",
+      "url_png": "https://raw.githubusercontent.com/iniwor/m_news/main/portadas/monitor-20261219-pm-180000/01-ecatepec-camaras-irregulares.png",
+      "url_pages": "https://iniwor.github.io/m_news/portadas/monitor-20261219-pm-180000/01-ecatepec-camaras-irregulares.webp",
+      "width": 1080,
+      "height": 1350,
+      "formato": "webp",
+      "calidad": 90,
+      "bytes": 131692,
+      "bytes_png": 1375624,
+      "ahorro_pct": 90,
+      "objetivo_700kb": true
+    }
+  ],
+  "errores": []
+}
