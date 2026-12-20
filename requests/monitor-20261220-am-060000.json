@@ -1,0 +1,23 @@
+{
+  "items": [
+    {
+      "titulo": "Trump amenaza con arancel de 50% a autos canadienses",
+      "imagen": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Gv9XpH4soXoPehghwWd1C4A9GVY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/YX6GQHUQG5BTRDGUFRB7FCNSYQ.jpg",
+      "slug": "01-trump-arancel-autos-canadienses"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-20",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "01-trump-arancel-autos-canadienses",
+        "copy": "Trump amenaza con arancel de 50% a autos canadienses\n\n#Trump #Aranceles #Comercio\n\nDonald Trump amenazó con duplicar al 50 por ciento el arancel general para los vehículos fabricados en Canadá, a partir del 1 de enero. La advertencia ocurre mientras ambos gobiernos negocian sin alcanzar un acuerdo comercial.\n\nLa Casa Blanca no confirmó si aplicará la medida y todavía no existe una orden ejecutiva. La incertidumbre afecta a empresas de ambos países y puede presionar la relación comercial de Norteamérica.",
+        "fuente": "https://www.elfinanciero.com.mx/economia/2026/12/19/ano-nuevo-con-mas-aranceles-trump-amenaza-con-impuesto-del-50-a-autos-canadienses/",
+        "tipo": "nacional"
+      }
+    ]
+  }
+}
