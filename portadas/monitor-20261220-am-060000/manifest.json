@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "solicitud": "monitor-20261220-am-060000",
+  "request_sha256": "bd79d006f4565d4ac9f1cecebbcdf0b8a9c639259efe0987a93f483c5ac8c7aa",
+  "plantilla": "https://iniwor.github.io/m_news/",
+  "ref": "main",
+  "total": 1,
+  "solicitadas": 1,
+  "parcial": false,
+  "generado": "2026-12-20T12:01:55.416Z",
+  "portadas": [
+    {
+      "titulo": "Trump amenaza con arancel de 50% a autos canadienses",
+      "slug": "01-trump-arancel-autos-canadienses",
+      "archivo": "portadas/monitor-20261220-am-060000/01-trump-arancel-autos-canadienses.webp",
+      "logotipo_verificado": true,
+      "archivo_png": "portadas/monitor-20261220-am-060000/01-trump-arancel-autos-canadienses.png",
+      "imagen_utilizada": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Gv9XpH4soXoPehghwWd1C4A9GVY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/YX6GQHUQG5BTRDGUFRB7FCNSYQ.jpg",
+      "alternativa_usada": false,
+      "intentos_imagen": 1,
+      "url_directa": "https://raw.githubusercontent.com/iniwor/m_news/main/portadas/monitor-20261220-am-060000/01-trump-arancel-autos-canadienses.webp",
+      "url_webp": "https://raw.githubusercontent.com/iniwor/m_news/main/portadas/monitor-20261220-am-060000/01-trump-arancel-autos-canadienses.webp",
+      "url_png": "https://raw.githubusercontent.com/iniwor/m_news/main/portadas/monitor-20261220-am-060000/01-trump-arancel-autos-canadienses.png",
+      "url_pages": "https://iniwor.github.io/m_news/portadas/monitor-20261220-am-060000/01-trump-arancel-autos-canadienses.webp",
+      "width": 1080,
+      "height": 1350,
+      "formato": "webp",
+      "calidad": 90,
+      "bytes": 101072,
+      "bytes_png": 1139458,
+      "ahorro_pct": 91,
+      "objetivo_700kb": true
+    }
+  ],
+  "errores": []
+}
