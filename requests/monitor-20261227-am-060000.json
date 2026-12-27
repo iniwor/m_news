@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "titulo": "OAPAS de Naucalpan acumula deuda de 2 mil 246 millones de pesos",
+      "imagen": "https://i0.wp.com/adnoticias.mx/wp-content/uploads/2026/12/Copia-de-Sin-titulo-8-2.jpg?fit=1200%2C675&ssl=1",
+      "slug": "01-oapas-naucalpan-deuda-2246-millones"
+    },
+    {
+      "titulo": "Ecatepec gestiona nueva estación del Mexibús para estudiantes y vecinos",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/nueva-estacion-mexibus-ecatepec-ubicacion-1024x577.jpg",
+      "slug": "02-ecatepec-nueva-estacion-mexibus"
+    },
+    {
+      "titulo": "STPS anuncia inspecciones a La Esperanza por presunta explotación laboral",
+      "imagen": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/tsXw2GXeOFceOdH-vHxpfBwZCso=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/HL5RQQFFJFGHRBC44SFUIVD324.jpg",
+      "slug": "03-stps-inspecciones-la-esperanza"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-27",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "01-oapas-naucalpan-deuda-2246-millones",
+        "copy": "OAPAS de Naucalpan acumula deuda de 2 mil 246 millones de pesos\n\n#Naucalpan #OAPAS #Agua\n\nEl Organismo de Agua Potable, Alcantarillado y Saneamiento de Naucalpan acumuló 2 mil 246 millones de pesos en cuentas por pagar, según sus estados financieros al 30 de septiembre de 2026. La deuda compromete al organismo responsable de un servicio esencial para el municipio.\n\nConagua concentra mil 202.57 millones de pesos y la CAEM otros 417.31 millones. Fitch advirtió riesgos para las finanzas municipales.",
+        "fuente": "https://adnoticias.mx/debe-oapas-de-naucalpan-2-mil-246-millones-de-pesos/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-ecatepec-nueva-estacion-mexibus",
+        "copy": "Ecatepec gestiona nueva estación del Mexibús para estudiantes y vecinos\n\n#Ecatepec #Mexibus #Transporte\n\nEl gobierno de Ecatepec gestiona una nueva estación del Mexibús para beneficiar a estudiantes y vecinos. La propuesta se encuentra en revisión y busca definir una ubicación que mejore el acceso al transporte público.\n\nLa autoridad municipal aún debe precisar el punto exacto, los plazos y las condiciones para que el proyecto pueda concretarse.",
+        "fuente": "https://seunonoticias.mx/2026/12/26/nueva-estacion-del-mexibus-en-ecatepec-esta-seria-su-ubicacion/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "03-stps-inspecciones-la-esperanza",
+        "copy": "STPS anuncia inspecciones a La Esperanza por presunta explotación laboral\n\n#Trabajo #STPS #DerechosLaborales\n\nLa Secretaría del Trabajo y Previsión Social confirmó una investigación e inspecciones a la panadería La Esperanza, luego de señalamientos por presunta explotación laboral. La dependencia informó que revisará las condiciones denunciadas.\n\nEl procedimiento deberá determinar si existieron incumplimientos laborales y definir las acciones correspondientes conforme a la investigación.",
+        "fuente": "https://www.elfinanciero.com.mx/food-and-drink/2026/12/26/stps-anuncia-inspecciones-a-la-esperanza-tras-senalamientos-por-presunta-explotacion-laboral/",
+        "tipo": "nacional"
+      }
+    ]
+  }
+}
