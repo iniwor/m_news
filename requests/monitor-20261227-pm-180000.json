@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "titulo": "DIF Toluca abrirá inscripciones a talleres de oficios en enero",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/DIF-Toluca-abrira-inscripciones-a-talleres-de-oficios-en-enero-de-2027_20261227_162302_0000.jpg",
+      "slug": "01-dif-toluca-talleres-oficios-enero"
+    },
+    {
+      "titulo": "Toluca rescata 500 animales en situación de riesgo y maltrato",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/Toluca-rescata-a-500-animales-en-situacion-de-riesgo-y-maltrato-durante-202_20261227_155541_0000.jpg",
+      "slug": "02-toluca-rescate-500-animales"
+    },
+    {
+      "titulo": "Huixquilucan retira 35 kilómetros de cable para prevenir accidentes",
+      "imagen": "https://edomex.quadratin.com.mx/www/wp-content/uploads/2026/12/Retira-Huixquilucan-35-kilometros-de-cable-para-prevenir-riesgos-viales-1-1160x700.jpeg",
+      "slug": "03-huixquilucan-retiro-cable-riesgos-viales"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-27",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "01-dif-toluca-talleres-oficios-enero",
+        "copy": "DIF Toluca abrirá inscripciones a talleres de oficios en enero\n\n#Toluca #Oficios #Emprendimiento\n\nEl DIF Toluca abrirá durante los primeros 15 días de enero de 2027 las inscripciones a sus talleres de oficios. La convocatoria busca fortalecer habilidades laborales y apoyar la economía de las familias.\n\nEl próximo ciclo busca impulsar el emprendimiento y fortalecer las habilidades laborales de quienes participen.",
+        "fuente": "https://seunonoticias.mx/2026/12/27/dif-toluca-abrira-inscripciones-a-talleres-de-oficios-en-enero-de-2027/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-toluca-rescate-500-animales",
+        "copy": "Toluca rescata 500 animales en situación de riesgo y maltrato\n\n#Toluca #BienestarAnimal #ProteccionAnimal\n\nDurante 2026, autoridades de Toluca y la Fiscalía mexiquense participaron en más de 40 cateos que permitieron rescatar a 500 animales en condiciones de maltrato, riesgo o vulnerabilidad.\n\nLas autoridades señalaron que las acciones forman parte de la política municipal contra el maltrato animal y del seguimiento a denuncias.",
+        "fuente": "https://seunonoticias.mx/2026/12/27/toluca-rescata-a-500-animales-en-situacion-de-riesgo-y-maltrato-durante-2026/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "03-huixquilucan-retiro-cable-riesgos-viales",
+        "copy": "Huixquilucan retira 35 kilómetros de cable para prevenir accidentes\n\n#Huixquilucan #Alumbrado #SeguridadVial\n\nHuixquilucan retiró 35 kilómetros de cableado en desuso en comunidades del municipio, en coordinación con empresas de telecomunicaciones. Los trabajos buscan reducir riesgos por líneas que podían caer o quedar enredadas en la vía pública.\n\nLa Agencia Municipal de Energía también reportó la sustitución de más de 930 luminarias por equipos LED para mejorar la iluminación y reducir el consumo eléctrico.",
+        "fuente": "https://edomex.quadratin.com.mx/retira-huixquilucan-35-kilometros-de-cable-para-prevenir-riesgos-viales/",
+        "tipo": "municipal"
+      }
+    ]
+  }
+}
