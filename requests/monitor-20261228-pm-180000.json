@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "titulo": "Tultitlán enfrenta desabasto mientras APAST deja 48.9 millones sin ejercer",
+      "imagen": "https://i0.wp.com/adnoticias.mx/wp-content/uploads/2026/12/Copia-de-Sin-titulo-10-1.jpg?fit=1200%2C675&ssl=1",
+      "slug": "01-tultitlan-desabasto-apast"
+    },
+    {
+      "titulo": "Ecatepec retira 630 cámaras instaladas ilegalmente en dos años",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/Retiran-630-camaras-ilegales-en-Ecatepec-durante-los-ultimos-dos-anos-En-el_20261228_135402_0000.jpg",
+      "slug": "02-ecatepec-retira-630-camaras"
+    },
+    {
+      "titulo": "Tlalnepantla aplicará descuentos en predial y agua durante 2027",
+      "imagen": "https://i0.wp.com/adnoticias.mx/wp-content/uploads/2026/12/f.jpeg?fit=576%2C324&ssl=1",
+      "slug": "03-tlalnepantla-descuentos-predial-agua"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-28",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "01-tultitlan-desabasto-apast",
+        "copy": "Tultitlán enfrenta desabasto mientras APAST deja 48.9 millones sin ejercer\n\n#Tultitlan #Agua #APAST\n\nVecinos de Tultitlán reportan semanas sin agua, mientras el organismo operador APAST cerró septiembre sin registrar recursos devengados ni pagados de su presupuesto de inversión pública. El monto no ejercido asciende a 48.9 millones de pesos.\n\nLa falta de suministro mantiene inconformidad vecinal y coloca bajo escrutinio el manejo de los recursos destinados a mejorar el servicio.",
+        "fuente": "https://adnoticias.mx/sin-agua-en-tultitlan-apast-tenia-48-9-millones-sin-ejercer/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-ecatepec-retira-630-camaras",
+        "copy": "Ecatepec retira 630 cámaras instaladas ilegalmente en dos años\n\n#Ecatepec #Seguridad #Videovigilancia\n\nAutoridades municipales, estatales y federales retiraron 630 cámaras instaladas ilegalmente sobre infraestructura pública de Ecatepec durante los últimos dos años. En los operativos participaron la Secretaría de Marina, la Policía Municipal y la Secretaría de Seguridad del Estado de México.\n\nLas autoridades señalaron que las acciones forman parte de la estrategia de seguridad municipal. El retiro busca recuperar el control de equipos colocados sin autorización en espacios públicos.",
+        "fuente": "https://seunonoticias.mx/2026/12/28/retiran-630-camaras-ilegales-en-ecatepec-durante-los-ultimos-dos-anos/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "03-tlalnepantla-descuentos-predial-agua",
+        "copy": "Tlalnepantla aplicará descuentos en predial y agua durante 2027\n\n#Tlalnepantla #Predial #Agua\n\nTlalnepantla aplicará bonificaciones por pronto pago y cumplimiento en predial y agua durante enero, febrero y marzo de 2027. El programa también contempla descuentos de 34% para grupos vulnerables, de acuerdo con la información municipal.\n\nLos beneficios están dirigidos a contribuyentes que cubran sus obligaciones dentro del periodo establecido. La medida puede reducir el gasto de los hogares y requiere consultar las condiciones de pago vigentes.",
+        "fuente": "https://adnoticias.mx/tlalnepantla-descuentos-predial-agua-2027/",
+        "tipo": "municipal"
+      }
+    ]
+  }
+}
