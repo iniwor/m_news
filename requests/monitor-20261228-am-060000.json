@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "titulo": "Naucalpan pierde cuatro de cada diez litros por fugas",
+      "imagen": "https://i0.wp.com/adnoticias.mx/wp-content/uploads/2026/12/naucalpan-agua-deficiente.jpg?fit=1200%2C675&ssl=1",
+      "slug": "01-naucalpan-agua-fugas"
+    },
+    {
+      "titulo": "Trump confirma ataque de precisión contra base militar en Cuba",
+      "imagen": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/CiN1CIcomR8fe5G1hHGOO6DWJ2c=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/T36A2AOLHBFADPDQKDQS2ZO234.jpg",
+      "slug": "02-trump-ataque-precision-cuba"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-28",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "01-naucalpan-agua-fugas",
+        "copy": "Naucalpan pierde cuatro de cada diez litros por fugas\n\n#Naucalpan #Agua #OAPAS\n\nEl organismo de agua de Naucalpan pierde cuatro de cada diez litros por fugas, de acuerdo con información difundida la noche del 27 de diciembre. El problema presiona la operación del servicio y obliga al Ayuntamiento a respaldar financieramente al organismo.\n\nOAPAS también mantiene obligaciones con Conagua y la CAEM. La situación deja como pendientes la reducción de fugas y la mejora del suministro para la población.",
+        "fuente": "https://adnoticias.mx/naucalpan-costo-servicio-agua-deficiente-oapas/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-trump-ataque-precision-cuba",
+        "copy": "Trump confirma ataque de precisión contra base militar en Cuba\n\n#Cuba #EstadosUnidos #Geopolitica\n\nDonald Trump confirmó durante la madrugada del 28 de diciembre ataques de precisión contra una base militar y un astillero naval en La Habana, Cuba. El anuncio fue difundido por el presidente estadounidense en medio de la tensión entre Washington y la isla.\n\nLas autoridades deberán precisar los daños, las víctimas y las consecuencias diplomáticas de la operación.",
+        "fuente": "https://www.elfinanciero.com.mx/mundo/2026/12/28/donald-trump-confirma-ataque-de-precision-contra-cuba-destruye-base-militar-de-la-habana/",
+        "tipo": "nacional"
+      }
+    ]
+  }
+}
