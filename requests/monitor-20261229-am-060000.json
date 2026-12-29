@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "titulo": "Jóvenes protestan en Toluca contra ataque de Estados Unidos a Cuba",
+      "imagen": "https://i0.wp.com/adnoticias.mx/wp-content/uploads/2026/12/protestas-1.jpg.jpeg?fit=1200%2C675&ssl=1",
+      "slug": "01-protesta-toluca-ataque-cuba"
+    },
+    {
+      "titulo": "Detienen a dos por presuntas extorsiones en Toluca y Metepec",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/extorsion-toluca-metepec-detienen-el-tejus-argentina-1024x577.jpg",
+      "slug": "02-detienen-dos-extorsiones-toluca-metepec"
+    },
+    {
+      "titulo": "Día de Reyes 2027 será 14% más caro para las familias",
+      "imagen": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/zDDMf7ECNJCzTHdxPu2Y5kg4ock=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/FX2RNZJWM5DULFWAIWOVXIDNXE.jpg",
+      "slug": "03-dia-reyes-2027-mas-caro"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-29",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "01-protesta-toluca-ataque-cuba",
+        "copy": "Jóvenes protestan en Toluca contra ataque de Estados Unidos a Cuba\n\n#Toluca #Cuba #Protesta\n\nJóvenes e integrantes de organizaciones sociales se manifestaron la noche del 28 de diciembre en Toluca contra la intervención militar de Estados Unidos en Cuba. Las personas participantes expresaron su rechazo al ataque y defendieron la soberanía de la isla.\n\nLa movilización ocurrió en el Valle de Toluca y se sumó a protestas registradas en otros puntos del país.",
+        "fuente": "https://adnoticias.mx/protesta-toluca-por-bombardeo-en-cuba/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-detienen-dos-extorsiones-toluca-metepec",
+        "copy": "Detienen a dos por presuntas extorsiones en Toluca y Metepec\n\n#Toluca #Metepec #Seguridad\n\nLa Secretaría de Marina detuvo a dos personas señaladas como presuntas responsables de identificar comercios para extorsionarlos en Toluca y Metepec. La captura ocurrió el 28 de diciembre y las personas quedaron a disposición de las autoridades competentes.\n\nLa investigación deberá establecer su probable participación y determinar su situación jurídica. Se mantiene la presunción de inocencia mientras continúan las diligencias.",
+        "fuente": "https://seunonoticias.mx/2026/12/28/caen-el-tejus-y-argentina-n-investigan-extorsiones-en-toluca-y-metepec/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "03-dia-reyes-2027-mas-caro",
+        "copy": "Día de Reyes 2027 será 14% más caro para las familias\n\n#ReyesMagos #Precios #Familias\n\nEl gasto para celebrar el Día de Reyes de 2027 aumentará 14% frente al año anterior. La compra de juguetes para dos niños llegaría a mil 550 pesos y una rosca grande con chocolate para 15 personas costaría alrededor de mil 28 pesos.\n\nEl ajuste presiona el presupuesto familiar al cierre del año y durante la primera semana de enero.",
+        "fuente": "https://www.elfinanciero.com.mx/empresas/2026/12/28/dia-de-reyes-magos-2027-saldra-14-mas-caro/",
+        "tipo": "nacional"
+      }
+    ]
+  }
+}
